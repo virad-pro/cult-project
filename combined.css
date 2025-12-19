@@ -1,0 +1,227 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Eater&display=swap');
+.eater-regular {
+  font-family: "Eater", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+.cult-image
+{
+    border-radius: 15px;
+
+}
+*
+{
+    padding: 0;
+    margin: 0;
+}
+
+nav
+{
+    background-color: black;
+    height: 70px;
+    position: fixed;
+    width: 100%;
+
+}.content
+{
+    padding-top: 70px;
+}
+.nav-under
+{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+   
+
+}
+.nav-under ul
+{
+
+  list-style-type: none;
+    
+
+
+    display: flex;
+    justify-content: space-between;
+   
+
+}
+.nav-under ul li
+{
+    
+    font-family: "Eater", serif;
+  font-weight: 400;
+  font-size: 40px;
+  font-style: normal;
+  margin:0 80px;
+  color: white;
+
+}
+.welcome
+{
+    font-family: "BBH Bartle", cursive;
+    font-size: 80px;
+    text-align: center;
+    margin-top: 20px;
+    color: white;
+    
+}
+.welcome-sub
+{
+    font-family: "Eater", serif;
+    font-size: 30px;
+    font-weight: bolder;
+    text-align: center;
+    margin-top: 20px;
+    color: white;
+    
+}
+.welcome-container
+{
+     background-image: url(ritual2.jpg);
+    background-size: cover;
+    height: 1000px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    fLex-direction: column;
+
+background-repeat: no-repeat;
+background-blend-mode: multiply;
+
+
+}
+#appearsecond
+{
+    
+  overflow: visible; /* lets inner div extend beyond */
+}
+#content-second
+{
+    min-height: 100vh;
+}
+
+
+.info p{
+    color: white;
+    background-color: black;
+    justify-content: center;
+    align-items: center;
+    padding-left: 20px;
+    height: 100%;
+    width: 50%;
+    margin:50px;
+font-size:30px;
+     font-family: "Eater", serif;
+     font-weight: bolder;
+}
+.info{
+    background-color: black;
+    
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: solid white 4px;
+}
+.objectives ul{
+    list-style-type: none;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+
+
+}
+.objectives ul li{
+    color: white;
+     font-family: "Eater", serif;
+}
+
+.text-container
+{
+    background-color: black;
+}
+#foundation:hover
+{
+    cursor:pointer ;   
+}
+#objective:hover
+{
+    cursor:pointer; 
+}
+
+
+#appearfirst{
+    background-color: black;
+}
+.skull
+{
+    width: 80px;
+    border-radius: 25px 0;
+    height: 30px;
+
+
+}
+.yes-btn
+{
+     width: 80px;
+    border-radius: 25px 0;
+    height: 30px;
+    font-weight: bold;
+
+}
+#appearfirst h1{
+    color: white;
+ font-family: "Eater", serif;
+font-size: 80px;
+display: none;}
+#appearfirst #first
+ {
+    display:block;
+ }
+
+ .content
+ {
+  
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+ }
+ .buttons
+ {
+    display: flex;
+    gap: 100px;
+ }
+ 
+ #first
+ {
+    display:block;
+ }
+ .yes-btn:hover
+ {
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: 0.3s;
+ }
+ .skull:hover
+ {
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: 0.3s;
+ }
+ #appearsecond
+ {
+    display: none;
+ }
+
